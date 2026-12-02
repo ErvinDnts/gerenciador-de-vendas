@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="br.com.uniesp.centralencomendas.domain.DomainJpaMappingTest" time="2.421" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="maven.user.extensions" value="C:\Users\ervin/.m2/extensions.xml"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\ervin\OneDrive\Documentos\faculdade\projetos\jonas\gerenciador-de-vendas\target\test-classes;C:\Users\ervin\OneDrive\Documentos\faculdade\projetos\jonas\gerenciador-de-vendas\target\classes;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.4.5\spring-boot-starter-data-jpa-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter\3.4.5\spring-boot-starter-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot\3.4.5\spring-boot-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.4.5\spring-boot-autoconfigure-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.4.5\spring-boot-starter-logging-3.4.5.jar;C:\Users\ervin\.m2\repository\ch\qos\logback\logback-classic\1.5.18\logback-classic-1.5.18.jar;C:\Users\ervin\.m2\repository\ch\qos\logback\logback-core\1.5.18\logback-core-1.5.18.jar;C:\Users\ervin\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.24.3\log4j-to-slf4j-2.24.3.jar;C:\Users\ervin\.m2\repository\org\apache\logging\log4j\log4j-api\2.24.3\log4j-api-2.24.3.jar;C:\Users\ervin\.m2\repository\org\slf4j\jul-to-slf4j\2.0.17\jul-to-slf4j-2.0.17.jar;C:\Users\ervin\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\ervin\.m2\repository\org\yaml\snakeyaml\2.3\snakeyaml-2.3.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.4.5\spring-boot-starter-jdbc-3.4.5.jar;C:\Users\ervin\.m2\repository\com\zaxxer\HikariCP\5.1.0\HikariCP-5.1.0.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-jdbc\6.2.6\spring-jdbc-6.2.6.jar;C:\Users\ervin\.m2\repository\org\hibernate\orm\hibernate-core\6.6.13.Final\hibernate-core-6.6.13.Final.jar;C:\Users\ervin\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\ervin\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\ervin\.m2\repository\org\jboss\logging\jboss-logging\3.6.1.Final\jboss-logging-3.6.1.Final.jar;C:\Users\ervin\.m2\repository\org\hibernate\common\hibernate-commons-annotations\7.0.3.Final\hibernate-commons-annotations-7.0.3.Final.jar;C:\Users\ervin\.m2\repository\io\smallrye\jandex\3.2.0\jandex-3.2.0.jar;C:\Users\ervin\.m2\repository\com\fasterxml\classmate\1.7.0\classmate-1.7.0.jar;C:\Users\ervin\.m2\repository\net\bytebuddy\byte-buddy\1.15.11\byte-buddy-1.15.11.jar;C:\Users\ervin\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.5\jaxb-runtime-4.0.5.jar;C:\Users\ervin\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\ervin\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\ervin\.m2\repository\org\glassfish\jaxb\txw2\4.0.5\txw2-4.0.5.jar;C:\Users\ervin\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\ervin\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\ervin\.m2\repository\org\antlr\antlr4-runtime\4.13.0\antlr4-runtime-4.13.0.jar;C:\Users\ervin\.m2\repository\org\springframework\data\spring-data-jpa\3.4.5\spring-data-jpa-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\data\spring-data-commons\3.4.5\spring-data-commons-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-orm\6.2.6\spring-orm-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-context\6.2.6\spring-context-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-aop\6.2.6\spring-aop-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-tx\6.2.6\spring-tx-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-beans\6.2.6\spring-beans-6.2.6.jar;C:\Users\ervin\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-aspects\6.2.6\spring-aspects-6.2.6.jar;C:\Users\ervin\.m2\repository\org\aspectj\aspectjweaver\1.9.24\aspectjweaver-1.9.24.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-validation\3.4.5\spring-boot-starter-validation-3.4.5.jar;C:\Users\ervin\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.40\tomcat-embed-el-10.1.40.jar;C:\Users\ervin\.m2\repository\org\hibernate\validator\hibernate-validator\8.0.2.Final\hibernate-validator-8.0.2.Final.jar;C:\Users\ervin\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.4.5\spring-boot-starter-web-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.4.5\spring-boot-starter-json-3.4.5.jar;C:\Users\ervin\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.3\jackson-databind-2.18.3.jar;C:\Users\ervin\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.3\jackson-annotations-2.18.3.jar;C:\Users\ervin\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.3\jackson-core-2.18.3.jar;C:\Users\ervin\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.18.3\jackson-datatype-jdk8-2.18.3.jar;C:\Users\ervin\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.18.3\jackson-datatype-jsr310-2.18.3.jar;C:\Users\ervin\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.18.3\jackson-module-parameter-names-2.18.3.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.4.5\spring-boot-starter-tomcat-3.4.5.jar;C:\Users\ervin\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.40\tomcat-embed-core-10.1.40.jar;C:\Users\ervin\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.40\tomcat-embed-websocket-10.1.40.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-web\6.2.6\spring-web-6.2.6.jar;C:\Users\ervin\.m2\repository\io\micrometer\micrometer-observation\1.14.6\micrometer-observation-1.14.6.jar;C:\Users\ervin\.m2\repository\io\micrometer\micrometer-commons\1.14.6\micrometer-commons-1.14.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-webmvc\6.2.6\spring-webmvc-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-expression\6.2.6\spring-expression-6.2.6.jar;C:\Users\ervin\.m2\repository\com\mysql\mysql-connector-j\9.1.0\mysql-connector-j-9.1.0.jar;C:\Users\ervin\.m2\repository\com\h2database\h2\2.3.232\h2-2.3.232.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.4.5\spring-boot-starter-test-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-test\3.4.5\spring-boot-test-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.4.5\spring-boot-test-autoconfigure-3.4.5.jar;C:\Users\ervin\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\ervin\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\ervin\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\ervin\.m2\repository\net\minidev\json-smart\2.5.2\json-smart-2.5.2.jar;C:\Users\ervin\.m2\repository\net\minidev\accessors-smart\2.5.2\accessors-smart-2.5.2.jar;C:\Users\ervin\.m2\repository\org\ow2\asm\asm\9.7.1\asm-9.7.1.jar;C:\Users\ervin\.m2\repository\org\assertj\assertj-core\3.26.3\assertj-core-3.26.3.jar;C:\Users\ervin\.m2\repository\org\awaitility\awaitility\4.2.2\awaitility-4.2.2.jar;C:\Users\ervin\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\ervin\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\ervin\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\ervin\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\ervin\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\ervin\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\ervin\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\ervin\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\ervin\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;C:\Users\ervin\.m2\repository\org\mockito\mockito-core\5.14.2\mockito-core-5.14.2.jar;C:\Users\ervin\.m2\repository\net\bytebuddy\byte-buddy-agent\1.15.11\byte-buddy-agent-1.15.11.jar;C:\Users\ervin\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\ervin\.m2\repository\org\mockito\mockito-junit-jupiter\5.14.2\mockito-junit-jupiter-5.14.2.jar;C:\Users\ervin\.m2\repository\org\skyscreamer\jsonassert\1.5.3\jsonassert-1.5.3.jar;C:\Users\ervin\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-core\6.2.6\spring-core-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-jcl\6.2.6\spring-jcl-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-test\6.2.6\spring-test-6.2.6.jar;C:\Users\ervin\.m2\repository\org\xmlunit\xmlunit-core\2.10.0\xmlunit-core-2.10.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="maven.user.toolchains" value="C:\Users\ervin/.m2/toolchains.xml"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="mvnd.terminalWidth" value="120"/>
+    <property name="user.timezone" value="America/Fortaleza"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="maven.repo.central" value="https://repo.maven.apache.org/maven2"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="BR"/>
+    <property name="session.topDirectory" value="C:\Users\ervin\OneDrive\Documentos\faculdade\projetos\jonas\gerenciador-de-vendas"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\ervin\AppData\Local\Temp\surefire14946710361354815963\surefirebooter-20261202134301823_3.jar C:\Users\ervin\AppData\Local\Temp\surefire14946710361354815963 2026-12-02T13-43-01_494-jvmRun1 surefire-20261202134301823_1tmp surefire_0-20261202134301823_2tmp"/>
+    <property name="maven.project.settings" value="${session.rootDirectory}/.mvn/settings.xml"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\ervin\OneDrive\Documentos\faculdade\projetos\jonas\gerenciador-de-vendas\target\test-classes;C:\Users\ervin\OneDrive\Documentos\faculdade\projetos\jonas\gerenciador-de-vendas\target\classes;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.4.5\spring-boot-starter-data-jpa-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter\3.4.5\spring-boot-starter-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot\3.4.5\spring-boot-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.4.5\spring-boot-autoconfigure-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.4.5\spring-boot-starter-logging-3.4.5.jar;C:\Users\ervin\.m2\repository\ch\qos\logback\logback-classic\1.5.18\logback-classic-1.5.18.jar;C:\Users\ervin\.m2\repository\ch\qos\logback\logback-core\1.5.18\logback-core-1.5.18.jar;C:\Users\ervin\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.24.3\log4j-to-slf4j-2.24.3.jar;C:\Users\ervin\.m2\repository\org\apache\logging\log4j\log4j-api\2.24.3\log4j-api-2.24.3.jar;C:\Users\ervin\.m2\repository\org\slf4j\jul-to-slf4j\2.0.17\jul-to-slf4j-2.0.17.jar;C:\Users\ervin\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\ervin\.m2\repository\org\yaml\snakeyaml\2.3\snakeyaml-2.3.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.4.5\spring-boot-starter-jdbc-3.4.5.jar;C:\Users\ervin\.m2\repository\com\zaxxer\HikariCP\5.1.0\HikariCP-5.1.0.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-jdbc\6.2.6\spring-jdbc-6.2.6.jar;C:\Users\ervin\.m2\repository\org\hibernate\orm\hibernate-core\6.6.13.Final\hibernate-core-6.6.13.Final.jar;C:\Users\ervin\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\ervin\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\ervin\.m2\repository\org\jboss\logging\jboss-logging\3.6.1.Final\jboss-logging-3.6.1.Final.jar;C:\Users\ervin\.m2\repository\org\hibernate\common\hibernate-commons-annotations\7.0.3.Final\hibernate-commons-annotations-7.0.3.Final.jar;C:\Users\ervin\.m2\repository\io\smallrye\jandex\3.2.0\jandex-3.2.0.jar;C:\Users\ervin\.m2\repository\com\fasterxml\classmate\1.7.0\classmate-1.7.0.jar;C:\Users\ervin\.m2\repository\net\bytebuddy\byte-buddy\1.15.11\byte-buddy-1.15.11.jar;C:\Users\ervin\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.5\jaxb-runtime-4.0.5.jar;C:\Users\ervin\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\ervin\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\ervin\.m2\repository\org\glassfish\jaxb\txw2\4.0.5\txw2-4.0.5.jar;C:\Users\ervin\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\ervin\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\ervin\.m2\repository\org\antlr\antlr4-runtime\4.13.0\antlr4-runtime-4.13.0.jar;C:\Users\ervin\.m2\repository\org\springframework\data\spring-data-jpa\3.4.5\spring-data-jpa-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\data\spring-data-commons\3.4.5\spring-data-commons-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-orm\6.2.6\spring-orm-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-context\6.2.6\spring-context-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-aop\6.2.6\spring-aop-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-tx\6.2.6\spring-tx-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-beans\6.2.6\spring-beans-6.2.6.jar;C:\Users\ervin\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-aspects\6.2.6\spring-aspects-6.2.6.jar;C:\Users\ervin\.m2\repository\org\aspectj\aspectjweaver\1.9.24\aspectjweaver-1.9.24.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-validation\3.4.5\spring-boot-starter-validation-3.4.5.jar;C:\Users\ervin\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.40\tomcat-embed-el-10.1.40.jar;C:\Users\ervin\.m2\repository\org\hibernate\validator\hibernate-validator\8.0.2.Final\hibernate-validator-8.0.2.Final.jar;C:\Users\ervin\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.4.5\spring-boot-starter-web-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.4.5\spring-boot-starter-json-3.4.5.jar;C:\Users\ervin\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.3\jackson-databind-2.18.3.jar;C:\Users\ervin\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.3\jackson-annotations-2.18.3.jar;C:\Users\ervin\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.3\jackson-core-2.18.3.jar;C:\Users\ervin\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.18.3\jackson-datatype-jdk8-2.18.3.jar;C:\Users\ervin\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.18.3\jackson-datatype-jsr310-2.18.3.jar;C:\Users\ervin\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.18.3\jackson-module-parameter-names-2.18.3.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.4.5\spring-boot-starter-tomcat-3.4.5.jar;C:\Users\ervin\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.40\tomcat-embed-core-10.1.40.jar;C:\Users\ervin\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.40\tomcat-embed-websocket-10.1.40.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-web\6.2.6\spring-web-6.2.6.jar;C:\Users\ervin\.m2\repository\io\micrometer\micrometer-observation\1.14.6\micrometer-observation-1.14.6.jar;C:\Users\ervin\.m2\repository\io\micrometer\micrometer-commons\1.14.6\micrometer-commons-1.14.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-webmvc\6.2.6\spring-webmvc-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-expression\6.2.6\spring-expression-6.2.6.jar;C:\Users\ervin\.m2\repository\com\mysql\mysql-connector-j\9.1.0\mysql-connector-j-9.1.0.jar;C:\Users\ervin\.m2\repository\com\h2database\h2\2.3.232\h2-2.3.232.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.4.5\spring-boot-starter-test-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-test\3.4.5\spring-boot-test-3.4.5.jar;C:\Users\ervin\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.4.5\spring-boot-test-autoconfigure-3.4.5.jar;C:\Users\ervin\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\ervin\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\ervin\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\ervin\.m2\repository\net\minidev\json-smart\2.5.2\json-smart-2.5.2.jar;C:\Users\ervin\.m2\repository\net\minidev\accessors-smart\2.5.2\accessors-smart-2.5.2.jar;C:\Users\ervin\.m2\repository\org\ow2\asm\asm\9.7.1\asm-9.7.1.jar;C:\Users\ervin\.m2\repository\org\assertj\assertj-core\3.26.3\assertj-core-3.26.3.jar;C:\Users\ervin\.m2\repository\org\awaitility\awaitility\4.2.2\awaitility-4.2.2.jar;C:\Users\ervin\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\ervin\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\ervin\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\ervin\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\ervin\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\ervin\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\ervin\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\ervin\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\ervin\.m2\repository\org\junit\platform\junit-platform-engine\1.11.4\junit-platform-engine-1.11.4.jar;C:\Users\ervin\.m2\repository\org\mockito\mockito-core\5.14.2\mockito-core-5.14.2.jar;C:\Users\ervin\.m2\repository\net\bytebuddy\byte-buddy-agent\1.15.11\byte-buddy-agent-1.15.11.jar;C:\Users\ervin\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\ervin\.m2\repository\org\mockito\mockito-junit-jupiter\5.14.2\mockito-junit-jupiter-5.14.2.jar;C:\Users\ervin\.m2\repository\org\skyscreamer\jsonassert\1.5.3\jsonassert-1.5.3.jar;C:\Users\ervin\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-core\6.2.6\spring-core-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-jcl\6.2.6\spring-jcl-6.2.6.jar;C:\Users\ervin\.m2\repository\org\springframework\spring-test\6.2.6\spring-test-6.2.6.jar;C:\Users\ervin\.m2\repository\org\xmlunit\xmlunit-core\2.10.0\xmlunit-core-2.10.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\ervin"/>
+    <property name="user.language" value="pt"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="maven.user.conf" value="C:\Users\ervin/.m2"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\ervin\OneDrive\Documentos\faculdade\projetos\jonas\gerenciador-de-vendas"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="maven.project.conf" value="${session.rootDirectory}/.mvn"/>
+    <property name="surefire.real.class.path" value="C:\Users\ervin\AppData\Local\Temp\surefire14946710361354815963\surefirebooter-20261202134301823_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.8+12-LTS-250"/>
+    <property name="maven.style.color" value="never"/>
+    <property name="user.name" value="ervin"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="maven.installation.conf" value="C:\Users\ervin\Downloads\maven-mvnd-2.0.0-rc-3-windows-amd64\maven-mvnd-2.0.0-rc-3-windows-amd64\mvn/conf"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="maven.installation.toolchains" value="C:\Users\ervin\Downloads\maven-mvnd-2.0.0-rc-3-windows-amd64\maven-mvnd-2.0.0-rc-3-windows-amd64\mvn/conf/toolchains.xml"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\ervin\.m2\repository"/>
+    <property name="maven.project.extensions" value="${session.rootDirectory}/.mvn/extensions.xml"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\ervin\AppData\Local\Temp\"/>
+    <property name="maven.installation.extensions" value="C:\Users\ervin\Downloads\maven-mvnd-2.0.0-rc-3-windows-amd64\maven-mvnd-2.0.0-rc-3-windows-amd64\mvn/conf/extensions.xml"/>
+    <property name="com.zaxxer.hikari.pool_number" value="1"/>
+    <property name="java.version" value="21.0.8"/>
+    <property name="user.dir" value="C:\Users\ervin\OneDrive\Documentos\faculdade\projetos\jonas\gerenciador-de-vendas"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="maven.multiModuleProjectDirectory" value="C:\Users\ervin\OneDrive\Documentos\faculdade\projetos\jonas\gerenciador-de-vendas"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="25176"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\ervin\.codex\tmp\arg0-windows\codex-arg0SBXlfM;C:\Users\ervin\.codex\packages\app-server-daemon\releases\0.172.0-x86_64-pc-windows-msvc\codex-path;C:\Users\ervin\.codex\tmp\arg0-windows\codex-arg0caEFSr;C:\Users\ervin\AppData\Roaming\npm\node_modules\@openai\codex\node_modules\@openai\codex-win32-x64\vendor\x86_64-pc-windows-msvc\codex-path;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Users\ervin\Downloads\maven-mvnd-2.0.0-rc-3-windows-amd64\maven-mvnd-2.0.0-rc-3-windows-amd64\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\ervin\AppData\Local\Microsoft\WindowsApps;C:\Users\ervin\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ervin\AppData\Local\Kingsoft\WPS Office\12.1.0.27458\clitool;C:\Users\ervin\AppData\Roaming\npm;C:\Users\ervin\AppData\Local\Programs\Antigravity IDE\bin;c:\Users\ervin\.vscode\extensions\vscjava.vscode-java-debug-0.60.0\bundled\scripts\noConfigScripts;c:\Users\ervin\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\ervin\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.8+12-LTS-250"/>
+    <property name="maven.installation.settings" value="C:\Users\ervin\Downloads\maven-mvnd-2.0.0-rc-3-windows-amd64\maven-mvnd-2.0.0-rc-3-windows-amd64\mvn/conf/settings.xml"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="maven.user.settings" value="C:\Users\ervin/.m2/settings.xml"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="devePersistirECarregarTodasAsEntidadesERelacionamentosJpa" classname="br.com.uniesp.centralencomendas.domain.DomainJpaMappingTest" time="0.568">
+    <system-out><![CDATA[2026-12-02T13:43:21.884-03:00  INFO 25176 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.com.uniesp.centralencomendas.domain.DomainJpaMappingTest]: DomainJpaMappingTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-02T13:43:21.987-03:00  INFO 25176 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.com.uniesp.centralencomendas.CentralEncomendasApplication for test class br.com.uniesp.centralencomendas.domain.DomainJpaMappingTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.5)
+
+2026-12-02T13:43:22.056-03:00  INFO 25176 --- [           main] b.c.u.c.domain.DomainJpaMappingTest      : Starting DomainJpaMappingTest using Java 21.0.8 with PID 25176 (started by ervin in C:\Users\ervin\OneDrive\Documentos\faculdade\projetos\jonas\gerenciador-de-vendas)
+2026-12-02T13:43:22.057-03:00  INFO 25176 --- [           main] b.c.u.c.domain.DomainJpaMappingTest      : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T13:43:22.404-03:00  INFO 25176 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-02T13:43:22.568-03:00  INFO 25176 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 160 ms. Found 11 JPA repository interfaces.
+2026-12-02T13:43:22.616-03:00  INFO 25176 --- [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-12-02T13:43:22.691-03:00  INFO 25176 --- [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:3607d64d-8518-4ee6-8cd6-d151713bb079;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-12-02T13:43:22.790-03:00  INFO 25176 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-02T13:43:22.803-03:00  INFO 25176 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-02T13:43:22.847-03:00  INFO 25176 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-02T13:43:22.853-03:00  INFO 25176 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseFactory$EmbeddedDataSourceProxy@1a6c32a2']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-02T13:43:23.156-03:00  INFO 25176 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    drop table if exists agendas_semana cascade 
+Hibernate: 
+    drop table if exists clientes cascade 
+Hibernate: 
+    drop table if exists colaboradores cascade 
+Hibernate: 
+    drop table if exists encomendas cascade 
+Hibernate: 
+    drop table if exists entregas cascade 
+Hibernate: 
+    drop table if exists itens_encomenda cascade 
+Hibernate: 
+    drop table if exists itens_material_encomenda cascade 
+Hibernate: 
+    drop table if exists materiais_especiais cascade 
+Hibernate: 
+    drop table if exists pagamentos cascade 
+Hibernate: 
+    drop table if exists produto_material_especial cascade 
+Hibernate: 
+    drop table if exists produtos_catalogo cascade 
+Hibernate: 
+    drop table if exists solicitacoes_alteracao cascade 
+Hibernate: 
+    create table agendas_semana (
+        capacidade_maxima_pedidos integer not null,
+        data_fim date not null,
+        data_inicio date not null,
+        pedidos_reservados integer not null,
+        id bigint generated by default as identity,
+        codigo_semana varchar(30) not null unique,
+        primary key (id)
+    )
+Hibernate: 
+    create table clientes (
+        data_cadastro timestamp(6) not null,
+        id bigint generated by default as identity,
+        telefone varchar(25) not null,
+        email varchar(120),
+        nome varchar(120) not null,
+        observacoes varchar(500),
+        primary key (id)
+    )
+Hibernate: 
+    create table colaboradores (
+        ativo boolean not null,
+        id bigint generated by default as identity,
+        email varchar(120) not null unique,
+        nome varchar(120) not null,
+        setor enum ('ADMINISTRACAO','ATENDIMENTO','ENTREGA','PRODUCAO') not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table encomendas (
+        data_prazo_prometido date not null,
+        materiais_conferidos boolean not null,
+        prazo_alteracao_sem_custo_dias integer not null,
+        valor_sinal_exigido numeric(10,2) not null,
+        valor_total numeric(10,2) not null,
+        agenda_semana_id bigint not null,
+        atendente_id bigint not null,
+        cliente_id bigint not null,
+        data_conclusao_producao timestamp(6),
+        data_liberacao_producao timestamp(6),
+        data_pedido timestamp(6) not null,
+        id bigint generated by default as identity,
+        codigo varchar(30) not null unique,
+        observacoes_gerais varchar(1000),
+        canal_origem enum ('INSTAGRAM','PRESENCIAL','WHATSAPP') not null,
+        status enum ('AGUARDANDO_SINAL_MATERIAL','CANCELADO','EM_PRODUCAO','ENTREGUE','PRONTO') not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table entregas (
+        concluida boolean not null,
+        data_prevista date not null,
+        data_realizada timestamp(6),
+        encomenda_id bigint not null unique,
+        id bigint generated by default as identity,
+        responsavel_entrega_id bigint,
+        endereco_entrega varchar(300),
+        observacoes varchar(400),
+        tipo enum ('ENTREGA_DOMICILIO','RETIRADA_LOJA') not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table itens_encomenda (
+        quantidade integer not null,
+        valor_unitario numeric(10,2) not null,
+        encomenda_id bigint not null,
+        id bigint generated by default as identity,
+        produto_id bigint not null,
+        personalizacao varchar(500) not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table itens_material_encomenda (
+        comprado boolean not null,
+        quantidade_necessaria numeric(10,2) not null,
+        data_confirmacao_compra timestamp(6),
+        encomenda_id bigint not null,
+        id bigint generated by default as identity,
+        material_especial_id bigint not null,
+        observacao varchar(300),
+        primary key (id)
+    )
+Hibernate: 
+    create table materiais_especiais (
+        ativo boolean not null,
+        id bigint generated by default as identity,
+        unidade_medida varchar(30) not null,
+        fornecedor_sugerido varchar(120),
+        nome varchar(120) not null unique,
+        descricao varchar(300),
+        primary key (id)
+    )
+Hibernate: 
+    create table pagamentos (
+        valor numeric(10,2) not null,
+        data_pagamento timestamp(6) not null,
+        encomenda_id bigint not null,
+        id bigint generated by default as identity,
+        registrado_por_id bigint not null,
+        observacao varchar(300),
+        forma enum ('CARTAO_CREDITO','CARTAO_DEBITO','DINHEIRO','PIX','TRANSFERENCIA') not null,
+        status enum ('CONFIRMADO','ESTORNADO') not null,
+        tipo enum ('ADICIONAL_ALTERACAO','PARCIAL','SALDO_FINAL','SINAL') not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table produto_material_especial (
+        material_especial_id bigint not null,
+        produto_id bigint not null,
+        primary key (material_especial_id, produto_id)
+    )
+Hibernate: 
+    create table produtos_catalogo (
+        ativo boolean not null,
+        peso_capacidade integer not null,
+        preco_base numeric(10,2) not null,
+        id bigint generated by default as identity,
+        nome varchar(120) not null,
+        descricao varchar(500),
+        categoria enum ('ANIVERSARIO','CASAMENTO','COMEMORACAO','EVENTO_CORPORATIVO','OUTRO') not null,
+        primary key (id)
+    )
+Hibernate: 
+    create table solicitacoes_alteracao (
+        custo_adicional numeric(10,2) not null,
+        dentro_do_prazo_sem_custo boolean not null,
+        avaliador_producao_id bigint,
+        data_resposta timestamp(6),
+        data_solicitacao timestamp(6) not null,
+        encomenda_id bigint not null,
+        id bigint generated by default as identity,
+        solicitante_id bigint not null,
+        motivo_resposta varchar(500),
+        descricao_mudanca varchar(600) not null,
+        status enum ('APROVADA','PENDENTE','RECUSADA') not null,
+        primary key (id)
+    )
+Hibernate: 
+    alter table if exists encomendas 
+       add constraint FK8q8hq0ylpx5v06euscl72al4h 
+       foreign key (agenda_semana_id) 
+       references agendas_semana
+Hibernate: 
+    alter table if exists encomendas 
+       add constraint FKjusirgdgvyqaofxdo851eph8j 
+       foreign key (atendente_id) 
+       references colaboradores
+Hibernate: 
+    alter table if exists encomendas 
+       add constraint FKk8sfk2dtjo0kegjo60g1bw4oo 
+       foreign key (cliente_id) 
+       references clientes
+Hibernate: 
+    alter table if exists entregas 
+       add constraint FKxjyijo9wegd8s2r4sfoamxnh 
+       foreign key (encomenda_id) 
+       references encomendas
+Hibernate: 
+    alter table if exists entregas 
+       add constraint FKbjeb8os0736129ysrb61879yr 
+       foreign key (responsavel_entrega_id) 
+       references colaboradores
+Hibernate: 
+    alter table if exists itens_encomenda 
+       add constraint FKlor92ve1rvu4ia2qes7yjbvrs 
+       foreign key (encomenda_id) 
+       references encomendas
+Hibernate: 
+    alter table if exists itens_encomenda 
+       add constraint FKsgv96ij9rm8nxj2it54futldn 
+       foreign key (produto_id) 
+       references produtos_catalogo
+Hibernate: 
+    alter table if exists itens_material_encomenda 
+       add constraint FKseu7la9rlp8msuy53127tvlw5 
+       foreign key (encomenda_id) 
+       references encomendas
+Hibernate: 
+    alter table if exists itens_material_encomenda 
+       add constraint FKcw4ocykr0vpqu3ihplpftgp7p 
+       foreign key (material_especial_id) 
+       references materiais_especiais
+Hibernate: 
+    alter table if exists pagamentos 
+       add constraint FKbv33exkxy6k362lk14opuecr9 
+       foreign key (encomenda_id) 
+       references encomendas
+Hibernate: 
+    alter table if exists pagamentos 
+       add constraint FKilqcaxtpl4gl4udiks3l7e2ds 
+       foreign key (registrado_por_id) 
+       references colaboradores
+Hibernate: 
+    alter table if exists produto_material_especial 
+       add constraint FK99o11fuqo5wqrsxc5170flwd7 
+       foreign key (material_especial_id) 
+       references materiais_especiais
+Hibernate: 
+    alter table if exists produto_material_especial 
+       add constraint FKqur2eq2quryqhvvaflcrulgju 
+       foreign key (produto_id) 
+       references produtos_catalogo
+Hibernate: 
+    alter table if exists solicitacoes_alteracao 
+       add constraint FKsyp30db80m40iw03ehq7in2ay 
+       foreign key (avaliador_producao_id) 
+       references colaboradores
+Hibernate: 
+    alter table if exists solicitacoes_alteracao 
+       add constraint FK8a3p8rmfao5u57h1etk4x4hqg 
+       foreign key (encomenda_id) 
+       references encomendas
+Hibernate: 
+    alter table if exists solicitacoes_alteracao 
+       add constraint FK4n6usl00kqevcei1sxva7oi 
+       foreign key (solicitante_id) 
+       references colaboradores
+2026-12-02T13:43:23.338-03:00  INFO 25176 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T13:43:23.713-03:00  INFO 25176 --- [           main] b.c.u.c.domain.DomainJpaMappingTest      : Started DomainJpaMappingTest in 1.715 seconds (process running for 21.716)
+Hibernate: 
+    insert 
+    into
+        clientes
+        (data_cadastro, email, nome, observacoes, telefone, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        colaboradores
+        (ativo, email, nome, setor, id) 
+    values
+        (?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        colaboradores
+        (ativo, email, nome, setor, id) 
+    values
+        (?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        materiais_especiais
+        (ativo, descricao, fornecedor_sugerido, nome, unidade_medida, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        produtos_catalogo
+        (ativo, categoria, descricao, nome, peso_capacidade, preco_base, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        produto_material_especial
+        (produto_id, material_especial_id) 
+    values
+        (?, ?)
+Hibernate: 
+    insert 
+    into
+        agendas_semana
+        (capacidade_maxima_pedidos, codigo_semana, data_fim, data_inicio, pedidos_reservados, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        encomendas
+        (agenda_semana_id, atendente_id, canal_origem, cliente_id, codigo, data_conclusao_producao, data_liberacao_producao, data_pedido, data_prazo_prometido, materiais_conferidos, observacoes_gerais, prazo_alteracao_sem_custo_dias, status, valor_sinal_exigido, valor_total, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        entregas
+        (concluida, data_prevista, data_realizada, encomenda_id, endereco_entrega, observacoes, responsavel_entrega_id, tipo, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        itens_encomenda
+        (encomenda_id, personalizacao, produto_id, quantidade, valor_unitario, id) 
+    values
+        (?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        itens_material_encomenda
+        (comprado, data_confirmacao_compra, encomenda_id, material_especial_id, observacao, quantidade_necessaria, id) 
+    values
+        (?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        pagamentos
+        (data_pagamento, encomenda_id, forma, observacao, registrado_por_id, status, tipo, valor, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    insert 
+    into
+        solicitacoes_alteracao
+        (avaliador_producao_id, custo_adicional, data_resposta, data_solicitacao, dentro_do_prazo_sem_custo, descricao_mudanca, encomenda_id, motivo_resposta, solicitante_id, status, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    update
+        agendas_semana 
+    set
+        capacidade_maxima_pedidos=?,
+        codigo_semana=?,
+        data_fim=?,
+        data_inicio=?,
+        pedidos_reservados=? 
+    where
+        id=?
+Hibernate: 
+    select
+        e1_0.id,
+        e1_0.agenda_semana_id,
+        e1_0.atendente_id,
+        e1_0.canal_origem,
+        e1_0.cliente_id,
+        e1_0.codigo,
+        e1_0.data_conclusao_producao,
+        e1_0.data_liberacao_producao,
+        e1_0.data_pedido,
+        e1_0.data_prazo_prometido,
+        e2_0.id,
+        e2_0.concluida,
+        e2_0.data_prevista,
+        e2_0.data_realizada,
+        e2_0.encomenda_id,
+        e2_0.endereco_entrega,
+        e2_0.observacoes,
+        e2_0.responsavel_entrega_id,
+        e2_0.tipo,
+        e1_0.materiais_conferidos,
+        e1_0.observacoes_gerais,
+        e1_0.prazo_alteracao_sem_custo_dias,
+        e1_0.status,
+        e1_0.valor_sinal_exigido,
+        e1_0.valor_total 
+    from
+        encomendas e1_0 
+    left join
+        entregas e2_0 
+            on e1_0.id=e2_0.encomenda_id 
+    where
+        e1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.data_cadastro,
+        c1_0.email,
+        c1_0.nome,
+        c1_0.observacoes,
+        c1_0.telefone 
+    from
+        clientes c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.ativo,
+        c1_0.email,
+        c1_0.nome,
+        c1_0.setor 
+    from
+        colaboradores c1_0 
+    where
+        c1_0.id=?
+Hibernate: 
+    select
+        as1_0.id,
+        as1_0.capacidade_maxima_pedidos,
+        as1_0.codigo_semana,
+        as1_0.data_fim,
+        as1_0.data_inicio,
+        as1_0.pedidos_reservados 
+    from
+        agendas_semana as1_0 
+    where
+        as1_0.id=?
+Hibernate: 
+    select
+        i1_0.encomenda_id,
+        i1_0.id,
+        i1_0.personalizacao,
+        i1_0.produto_id,
+        i1_0.quantidade,
+        i1_0.valor_unitario 
+    from
+        itens_encomenda i1_0 
+    where
+        i1_0.encomenda_id=?
+Hibernate: 
+    select
+        pc1_0.id,
+        pc1_0.ativo,
+        pc1_0.categoria,
+        pc1_0.descricao,
+        pc1_0.nome,
+        pc1_0.peso_capacidade,
+        pc1_0.preco_base 
+    from
+        produtos_catalogo pc1_0 
+    where
+        pc1_0.id=?
+Hibernate: 
+    select
+        me1_0.produto_id,
+        me1_1.id,
+        me1_1.ativo,
+        me1_1.descricao,
+        me1_1.fornecedor_sugerido,
+        me1_1.nome,
+        me1_1.unidade_medida 
+    from
+        produto_material_especial me1_0 
+    join
+        materiais_especiais me1_1 
+            on me1_1.id=me1_0.material_especial_id 
+    where
+        me1_0.produto_id=?
+Hibernate: 
+    select
+        me1_0.encomenda_id,
+        me1_0.id,
+        me1_0.comprado,
+        me1_0.data_confirmacao_compra,
+        me1_0.material_especial_id,
+        me1_0.observacao,
+        me1_0.quantidade_necessaria 
+    from
+        itens_material_encomenda me1_0 
+    where
+        me1_0.encomenda_id=?
+Hibernate: 
+    select
+        p1_0.encomenda_id,
+        p1_0.id,
+        p1_0.data_pagamento,
+        p1_0.forma,
+        p1_0.observacao,
+        p1_0.registrado_por_id,
+        p1_0.status,
+        p1_0.tipo,
+        p1_0.valor 
+    from
+        pagamentos p1_0 
+    where
+        p1_0.encomenda_id=?
+Hibernate: 
+    select
+        sa1_0.encomenda_id,
+        sa1_0.id,
+        sa1_0.avaliador_producao_id,
+        sa1_0.custo_adicional,
+        sa1_0.data_resposta,
+        sa1_0.data_solicitacao,
+        sa1_0.dentro_do_prazo_sem_custo,
+        sa1_0.descricao_mudanca,
+        sa1_0.motivo_resposta,
+        sa1_0.solicitante_id,
+        sa1_0.status 
+    from
+        solicitacoes_alteracao sa1_0 
+    where
+        sa1_0.encomenda_id=?
+]]></system-out>
+  </testcase>
+</testsuite>
