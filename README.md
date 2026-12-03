@@ -26,7 +26,7 @@ src/main/java/br/com/uniesp/centralencomendas/
 └── shared/              # enums, validação, exceções e respostas de erro
 ```
 
-As entidades contemplam clientes, colaboradores e setores; produtos e materiais especiais; agendas; encomendas e itens; pagamentos e estornos; solicitações de alteração; e entregas. Não há controllers/services HTTP de cadastro, pagamento, materiais, produção ou entrega no código atual. Logo, essas operações existem como modelo de domínio, não como endpoints REST.
+As entidades contemplam clientes, colaboradores e setores; produtos e materiais especiais; agendas; encomendas e itens; pagamentos e estornos; solicitações de alteração; e entregas. A API expõe cadastros básicos e operações da encomenda por rotas próprias, mantendo as regras de negócio no agregado `Encomenda`.
 
 ### Regras principais
 
@@ -53,6 +53,25 @@ Todas as rotas usam o prefixo `/api`.
 | `GET` | `/agendas-semana/{id}` | Busca agenda por ID. |
 | `GET` | `/agendas-semana/por-data?data=AAAA-MM-DD` | Busca agenda que cobre uma data. |
 | `PATCH` | `/agendas-semana/{id}/capacidade` | Ajusta capacidade máxima. |
+| `POST` | `/clientes` | Cadastra cliente. |
+| `GET` | `/clientes[?nome=...]` e `/clientes/{id}` | Lista, filtra por nome ou detalha clientes. |
+| `POST` | `/colaboradores` | Cadastra colaborador. |
+| `GET` | `/colaboradores` e `/colaboradores/{id}` | Lista ou detalha colaboradores. |
+| `POST` | `/produtos-catalogo` | Cadastra produto; pode associar `materiaisEspeciaisIds`. |
+| `GET` | `/produtos-catalogo` e `/produtos-catalogo/{id}` | Lista ou detalha produtos. |
+| `POST` | `/materiais-especiais` | Cadastra material especial. |
+| `GET` | `/materiais-especiais` e `/materiais-especiais/{id}` | Lista ou detalha materiais. |
+| `POST` | `/encomendas` | Cria encomenda com cliente, atendente, agenda, entrega, itens e materiais opcionais. |
+| `GET` | `/encomendas/{id}/itens`, `/materiais-especiais`, `/pagamentos`, `/solicitacoes-alteracao`, `/entrega` | Consulta componentes de uma encomenda. |
+| `POST` | `/encomendas/{id}/itens`, `/materiais-especiais`, `/pagamentos`, `/solicitacoes-alteracao` | Adiciona itens, materiais, pagamentos ou solicita uma alteração. |
+| `POST` | `/encomendas/{id}/materiais-especiais/{itemId}/confirmar-compra` | Confirma compra de material. |
+| `POST` | `/encomendas/{id}/materiais-especiais/conferir` | Conclui a conferência de materiais. |
+| `POST` | `/encomendas/{id}/pagamentos/{pagamentoId}/estorno` | Estorna pagamento com motivo. |
+| `POST` | `/encomendas/{id}/liberar-producao`, `/marcar-pronto`, `/cancelar` | Executa transições de status respeitando regras do domínio. |
+| `PATCH` | `/encomendas/{id}/solicitacoes-alteracao/{solicitacaoId}/aprovar` ou `/recusar` | Decide solicitação de alteração. |
+| `POST` | `/encomendas/{id}/entrega/concluir` | Conclui entrega após validações de saldo e responsável. |
+
+Rotas de componentes são aninhadas na encomenda para impedir que pagamentos, itens, materiais e entregas sejam alterados fora das regras do agregado. As rotas de criação aceitam JSON; enums usam os nomes definidos no código. Por exemplo, `setor` pode ser `ATENDIMENTO` e `categoria` pode ser `ANIVERSARIO`.
 
 Erros de recurso inexistente, regra de negócio, validação e conflito de persistência são convertidos em respostas JSON pelo `GlobalExceptionHandler`.
 
